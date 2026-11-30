@@ -5,6 +5,8 @@
 import argparse, json, os, sys
 import cv2, numpy as np
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+
 def camera_id(clip_name):
     """Camera id from a clip name such as 00002.00869_20261114_101500.mp4."""
     ...

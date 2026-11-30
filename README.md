@@ -53,7 +53,7 @@ Counting cars on a video by eye is easy to get wrong, so I made a line scan for 
 
 ## Demo
 
-The counter on three of the clips. The yellow line is the counting line, blue boxes are tracked vehicles, and they turn green once counted:
+The counter on two of the clips. The yellow line is the counting line, blue boxes are tracked vehicles, and they turn green once counted:
 
 ![The counter running on London traffic cameras](media/demo/car-counter.gif)
 
@@ -76,4 +76,4 @@ OpenCV, background subtraction, morphology, blob detection, multi object trackin
 
 The source code is private. Selected parts are available to employers for technical review. Contact me at [mkhodir77@gmail.com](mailto:mkhodir77@gmail.com).
 
-Copyright 2026 Mustafa Khodir. All rights reserved. Videos and designs may not be reused without permission. The camera footage belongs to Transport for London.
+Copyright 2026 Mustafa Khodir. All rights reserved. Photos, videos and designs may not be reused without permission. The camera footage belongs to Transport for London.
