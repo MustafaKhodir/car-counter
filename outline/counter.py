@@ -8,7 +8,7 @@ import cv2, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def camera_id(clip_name):
-    """Camera id from a clip name such as 00002.00869_20261114_101500.mp4."""
+    """Camera id from a clip name such as 00002.00869_20261114_155433.mp4."""
     ...
 
 def load_camera(cam_id, path=os.path.join(HERE, 'cameras.json')):
@@ -43,7 +43,7 @@ def road_mask_for(cfg, shape):
 
 def count_clip(path, cfg, on_frame=None, prepared=None, detections=None):
     """Run the counter on one clip. Returns the counts per direction and the events.
-prepared and detections let the tuning script reuse work between runs."""
+    prepared and detections let the tuning script reuse work between runs."""
     ...
 
 def draw(frame, tracks, counts, cfg):

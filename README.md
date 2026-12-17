@@ -61,8 +61,8 @@ The full run is [car-counter.mp4](media/demo/car-counter.mp4). It shows the back
 
 ## What's in this repo
 
-- [outline/counter.py](outline/counter.py) the counter with its structure, comments and function names. The working logic is in the private repository, along with the recorder, the line scan tool, the tuning and scoring scripts, the hand counts and the clips.
-- [media/demo](media/demo) the demo video and GIF, and the still in [media](media).
+- [outline/counter.py](outline/counter.py): the counter with its structure, comments and function names. The working logic is in the private repository, along with the recorder, the line scan tool, the tuning and scoring scripts, the hand counts and the clips.
+- [media/demo](media/demo): the demo video and GIF, and the still in [media](media).
 
 ## Footage
 
