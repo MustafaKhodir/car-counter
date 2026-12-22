@@ -17,7 +17,7 @@ I recorded clips from four busy London roads on a Saturday afternoon in November
 | Agreement | **89%** |
 | Clips exactly right | 1 of 5 |
 
-On the 8 tuning clips (99 vehicles) it matches the hand count exactly, but that only shows the tuning worked. The held out number is the one to quote.
+On the 8 tuning clips (99 vehicles) it matches the hand count exactly, but those are the clips it was tuned on, so I quote the held out number.
 
 | Camera | Held out clips | Hand | Program |
 | --- | --- | --- | --- |
@@ -26,14 +26,14 @@ On the 8 tuning clips (99 vehicles) it matches the hand count exactly, but that 
 | A12 Preston Drive | 2 | 37 | 34 |
 | A2 Arbuthnot Lane | 1 | 16 | 12 |
 
-The program undercounts rather than overcounts. The errors are explained below.
+On all four cameras it counted the same as me or fewer. The reasons are below.
 
 ## How it works
 
-1. **Background.** Each clip is short and the camera does not move, so the background is the median of every second frame. Parked and queued traffic that does not move drops into the background.
-2. **Moving pixels.** Each frame is compared with the background. Pixels that differ by more than a threshold, inside a hand drawn road area, are kept. An opening removes noise and a closing joins the parts of one vehicle into a single blob.
-3. **Tracking.** Each blob is matched to the nearest track from the last frame, closest pairs first, with a limit on how far a vehicle can move between frames. A track that is not seen for a few frames is dropped.
-4. **Counting.** A track is counted once, when its centre crosses the counting line. The side it ends up on gives the direction.
+1. Background. Each clip is short and the camera does not move, so the background is the median of every second frame. Parked and queued traffic that does not move drops into the background.
+2. Moving pixels. Each frame is compared with the background. Pixels that differ by more than a threshold, inside a hand drawn road area, are kept. An opening removes noise and a closing joins the parts of one vehicle into a single blob.
+3. Tracking. Each blob is matched to the nearest track from the last frame, closest pairs first, with a limit on how far a vehicle can move between frames. A track that is not seen for a few frames is dropped.
+4. Counting. A track is counted once, when its centre crosses the counting line. The side it ends up on gives the direction.
 
 Each camera looks at a different road, so the road area, the counting line, the direction names and the tuned thresholds live in a small settings file, one entry per camera.
 
