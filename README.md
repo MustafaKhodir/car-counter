@@ -45,7 +45,7 @@ Counting cars on a video by eye is easy to get wrong, so I made a line scan for 
 
 | Problem | What happens | How it is handled |
 | --- | --- | --- |
-| Cars side by side | On the A2 the cars are small and far away. Two cars in next door lanes can join into one blob and count as one | The A2 has a lower threshold, a smaller minimum size and a lighter closing than the nearer cameras. It still misses some, which is half of the held out error |
+| Cars side by side | On the A2 the cars are small and far away. Two cars in neighbouring lanes can join into one blob and count as one | The A2 has a lower threshold, a smaller minimum size and a lighter closing than the nearer cameras. It still misses some, which is half of the held out error |
 | Cars behind the caption | TfL prints the camera name over the bottom of every frame. On the A2 the nearest lane runs under it, so those cars are mostly hidden | Not fixed. The hand count includes them, so the program is marked wrong for each one it misses. A camera without the caption, or a counting line placed higher, would avoid it |
 | Buses and lorries | A long vehicle can break into several blobs, and each blob can cross the line | A stronger closing on the near cameras keeps each vehicle in one piece. There is also a rule that ignores a second crossing right next to a recent one, which the tuning did not need |
 | Corrupted frames | One A406 clip starts with 1.8 seconds of broken frames from the camera feed | The median background is not affected because most frames are clean. Vehicles in the broken part are not in the hand count |
